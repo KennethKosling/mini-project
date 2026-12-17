@@ -316,15 +316,15 @@ SMALLER SCREEN
 @media (max-width: 1024px) {
   .section__description--para {
     font-size: 20px;
-  }  
+  }
 }
 
-@media (max-wdith: 768px) {
+@media (max-width: 768px) {
   a {
     font-size: 16px;
   }
 
-  .course{
+  .course {
     gap: 4px;
   }
 
@@ -357,7 +357,8 @@ SMALLER SCREEN
     width: 100%;
   }
 
-  input, textarea {
+  input,
+  textarea {
     width: 400px;
   }
 }
